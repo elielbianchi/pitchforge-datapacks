@@ -1,5 +1,34 @@
 {
   "format": "pitchforge-world-db-catalog",
   "version": 1,
-  "packs": []
+  "packs": [
+    {
+      "id": "pitchforge-real",
+      "name": "Patch Ultimate Dez/26",
+      "author": "PitchForge",
+      "version": "2026.1",
+      "baseYear": 2026,
+      "url": "https://github.com/maiksantos47/support/releases/download/v2026.1/pitchforge-real-teste.json",
+      "sha256": "c0566fd2ad703ce201c9291f2d2b62b747f7dd61990ebf463fda5ecc044779e4",
+      "bytes": 36231755,
+      "approvedAt": "2026-12-14",
+      "images": {
+        "logos": {
+          "url": "https://github.com/maiksantos47/support/releases/download/v2026.1/pitchforge-logos.sqlite",
+          "sha256": "05a0a0979e19a21592d420be9eb1e437a73bf34b8bb30ae4f6d9b748a43a3f51",
+          "bytes": 20840448
+        },
+        "faces": {
+          "url": "https://github.com/maiksantos47/support/releases/download/v2026.1/pitchforge-faces.sqlite",
+          "sha256": "f775674db9b4efb253ca4ba3bb262c80d1cb6e7f7584638a79a816a478bb2bf5",
+          "bytes": 256638976
+        },
+        "regens": {
+          "url": "https://github.com/maiksantos47/support/releases/download/v2026.1/pitchforge-regens.sqlite",
+          "sha256": "f53ba6e1e7d25f2473c04e2d6ee7e9e009c23d076cd7a96faf246fa7209351c3",
+          "bytes": 117768192
+        }
+      }
+    }
+  ]
 }
