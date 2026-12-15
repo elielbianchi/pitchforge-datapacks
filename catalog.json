@@ -5,26 +5,26 @@
     {
       "id": "pitchforge-real",
       "name": "Patch Ultimate Dez/26",
-      "author": "PitchForge",
-      "version": "2026.1",
+      "author": "Comunidade PFF",
+      "version": "2026.2",
       "baseYear": 2026,
-      "url": "https://github.com/maiksantos47/support/releases/download/v2026.1/pitchforge-real-teste.json",
-      "sha256": "c0566fd2ad703ce201c9291f2d2b62b747f7dd61990ebf463fda5ecc044779e4",
-      "bytes": 36231755,
-      "approvedAt": "2026-12-14",
+      "url": "pf1:ZflLDDzXR7MgtR0q1Txe5TCM6XrMzv3Y1KSX6cEWh5Bo22EoaCWI3bHDdC9cfv9GC7KC6EcmsTzu7To4MNIvuyeqrI6OzKVvgWEg0i8gLtXuGOYfhL07qvVygMNK7g==",
+      "sha256": "a7ebf6a1a3ebb7e8b55f6a7601607e0fe42d90eacd0dc6e780be99b480e41905",
+      "bytes": 36483985,
+      "approvedAt": "2026-12-15",
       "images": {
         "logos": {
-          "url": "https://github.com/maiksantos47/support/releases/download/v2026.1/pitchforge-logos.sqlite",
+          "url": "pf1:ZflLDDzXqoKkoafMfHMjfCxvJMcGlRE+ZXK356ed0rSe85g9VZG2LRJO9YbL5qI79vcRxZ+eLvtZ2eyK2v7y8PjP3cNvewGjdl3ZNowLU2eYQv40mFzVVDM3hPSSmw==",
           "sha256": "05a0a0979e19a21592d420be9eb1e437a73bf34b8bb30ae4f6d9b748a43a3f51",
           "bytes": 20840448
         },
         "faces": {
-          "url": "https://github.com/maiksantos47/support/releases/download/v2026.1/pitchforge-faces.sqlite",
+          "url": "pf1:ZflLDDzX6h/W5YV9z15mNaDiKjQZFL2ZhGB3Ga/lsvROGunxBgQXEp+woWgzEzntKCnyBiE2Fh98w3DAxmCUTrB0MBykYh+9lBGm+f0i+oMdZRh1qgTt+iefgELQoQ==",
           "sha256": "f775674db9b4efb253ca4ba3bb262c80d1cb6e7f7584638a79a816a478bb2bf5",
           "bytes": 256638976
         },
         "regens": {
-          "url": "https://github.com/maiksantos47/support/releases/download/v2026.1/pitchforge-regens.sqlite",
+          "url": "pf1:ZflLDDzXvhUBetHmJISY3WseHH9ciU8KaQ4qW1IShl7Ql4aRTyewRlvBLULLlj1N6v0vTnYTlmaIH1cGMRaSjvJJJfkgbtJu9zypt5xCAlN1twEUroRNohhRqaqrQg==",
           "sha256": "f53ba6e1e7d25f2473c04e2d6ee7e9e009c23d076cd7a96faf246fa7209351c3",
           "bytes": 117768192
         }
