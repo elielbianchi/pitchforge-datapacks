@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pitch Forge Football — Manual</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:0 auto;padding:16px 16px 48px;line-height:1.55;color:#1d2329;background:#fff}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #d9dee3;padding:8px 0;display:flex;gap:16px}
+a{color:#0b5fa5}h1{font-size:1.5rem}h2{font-size:1.2rem;margin-top:2rem}section{scroll-margin-top:56px;padding-bottom:24px;border-bottom:1px solid #d9dee3}
+code{background:#f1f3f5;padding:0 4px;border-radius:3px;overflow-wrap:anywhere}li{margin:.35rem 0}
+pre{background:#f1f3f5;padding:12px;border-radius:6px;overflow-x:auto;font-size:.85rem}pre code{background:none;padding:0;overflow-wrap:normal}
+@media(prefers-color-scheme:dark){body,nav{background:#0d1520;color:#e6ebf0}a{color:#8cc4ff}code,pre{background:#1b2735}nav,section{border-color:#2a3848}}</style>
+</head>
+<body>
+<nav><a href="#pt" hreflang="pt-BR">Português</a><a href="#en" hreflang="en">English</a><a href="#es" hreflang="es">Español</a></nav>
+<section id="pt" lang="pt-BR">
+<h1>Pitch Forge Football — Manual do jogo</h1>
+<p>Um guia rápido do que importa em cada parte do jogo. A simulação combina muitos fatores ao mesmo tempo, sempre com
+uma dose de imprevisto. Aqui você vê <strong>o que pesa</strong> em cada situação, não as contas por trás.</p>
+<hr />
+<h2>1. O mundo</h2>
+<ul>
+<li>O jogo começa de um banco de dados com clubes, jogadores, técnicos e competições reais na estrutura (nomes
+    fictícios no banco padrão).</li>
+<li>Depois do primeiro dia, o mundo é seu: cada carreira evolui do seu jeito. Jogadores crescem, caem de rendimento,
+    mudam de clube e se aposentam. Clubes sobem e descem de divisão, e técnicos trocam de emprego.</li>
+<li>Tudo roda no aparelho, sem internet.</li>
+</ul>
+<h2>2. Começando</h2>
+<ul>
+<li><strong>Escolha do clube:</strong> a diretoria define metas conforme o tamanho e o momento do clube (título, vaga
+    continental, meio de tabela, acesso, permanência).</li>
+<li><strong>Orçamento:</strong> saldo para transferências e folga na folha salarial. Dá para remanejar entre os dois.</li>
+<li><strong>Tempo:</strong> o botão Continuar avança dia a dia até o próximo compromisso (jogo, janela, decisão).</li>
+<li><strong>Começo da temporada:</strong> clubes sem técnico ou com elenco curto contratam na primeira semana.</li>
+</ul>
+<h2>3. Elenco</h2>
+<ul>
+<li><strong>Habilidade (OVR):</strong> o nível atual na melhor posição do jogador.</li>
+<li><strong>Potencial:</strong> até onde ele pode chegar. Os olheiros mostram uma faixa, que fica mais precisa quanto mais você
+    observa o jogador.</li>
+<li><strong>Posições:</strong> cada jogador tem posições naturais e posições em que se adapta. Fora delas, rende menos.</li>
+<li><strong>Condição física:</strong> cai com jogos e treinos e volta com descanso. Jogador cansado erra mais e corre mais risco
+    de lesão.</li>
+<li><strong>Ritmo de jogo:</strong> vem de jogar. Quem fica muito tempo parado perde ritmo.</li>
+<li><strong>Moral e satisfação:</strong> resultados, minutos jogados, papel no elenco e promessas cumpridas mexem com o humor.
+    Jogador insatisfeito rende menos e pode pedir para sair.</li>
+</ul>
+<h2>4. Táticas</h2>
+<p>Cada ajuste tem um lado bom e um custo. Nenhum é melhor em tudo: depende do seu elenco e do adversário.</p>
+<ul>
+<li><strong>Formação:</strong> define quem ocupa cada faixa do campo. Um elenco que encaixa na formação rende mais.</li>
+<li><strong>Mentalidade:</strong> arriscar mais cria chances, mas deixa espaço atrás. Proteger reduz riscos e também o ataque.</li>
+<li><strong>Ritmo:</strong> mais rápido acelera as jogadas e aumenta o desgaste e os erros.</li>
+<li><strong>Passe:</strong> curto valoriza a posse e a técnica; direto busca profundidade e jogadores rápidos.</li>
+<li><strong>Foco ofensivo:</strong> pelos lados (pontas, laterais, cruzamentos) ou por dentro (meias, tabelas, infiltração).</li>
+<li><strong>Plano ofensivo:</strong> trabalhar a bola até a área ou cruzar cedo.</li>
+<li><strong>Chutes de longe:</strong> mais tentativas de fora da área. Rendem com quem finaliza bem de longe; senão, desperdiçam
+    posse.</li>
+<li><strong>Dribles:</strong> mais jogadas individuais. Valorizam quem dribla bem e expõem quem não sabe.</li>
+<li><strong>Pressão defensiva:</strong> marcar mais alto recupera a bola antes, mas cansa e deixa espaço nas costas.</li>
+<li><strong>No intervalo e nas pausas:</strong> dá para trocar a tática, a formação e os jogadores. Na pausa, você vê também a
+    formação do adversário.</li>
+</ul>
+<h2>5. A partida, lance a lance</h2>
+<p>A partida é uma sequência de disputas. Em cada uma, as qualidades de quem ataca se medem contra as de quem
+defende, com o contexto do jogo e um pouco de sorte.</p>
+<ul>
+<li><strong>Passe:</strong> passe, visão, decisão e técnica, contra antecipação, posicionamento e marcação de quem tenta cortar.</li>
+<li><strong>Drible:</strong> drible, agilidade, aceleração e técnica, contra desarme, posicionamento e força do marcador.</li>
+<li><strong>Desarme:</strong> desarme, antecipação e concentração. O bote errado vira falta ou deixa o adversário passar.</li>
+<li><strong>Cruzamento e bola aérea:</strong> a qualidade de quem cruza, contra jogo aéreo, impulsão e força na área, dos dois
+    lados.</li>
+<li><strong>Finalização:</strong> finalização, compostura, técnica e decisão. A distância e a pressão do marcador mudam muito a
+    chance. Do outro lado, o goleiro: reflexos, posicionamento, um contra um e saída do gol.</li>
+<li><strong>Bola viva:</strong> depois de uma defesa, de um corte ou de uma dividida, a bola pode sobrar para qualquer um dos dois
+    times. O goleiro que segura repõe com a mão ou com o pé.</li>
+<li><strong>Expulsão:</strong> o time segue com um a menos até o fim.</li>
+<li><strong>Bola parada:</strong> escanteios, faltas e pênaltis dependem de quem cobra e de quem disputa na área.</li>
+<li><strong>Faltas e cartões:</strong> desarmes arriscados, cansaço e jogos tensos aumentam as faltas. Quem já tem cartão precisa
+    de mais cuidado.</li>
+<li><strong>Contexto:</strong> cansaço ao longo do jogo, mando de campo (pesa mais com estádio cheio), viagem longa, moral e a
+    leitura tática do técnico.</li>
+<li><strong>Momento:</strong> gols e boas sequências dão confiança ao time; o adversário pode reagir.</li>
+<li><strong>Sorte existe:</strong> um time mais fraco pode vencer um jogo, mas ao longo da temporada a qualidade aparece.</li>
+</ul>
+<h2>6. Calendário e desgaste</h2>
+<ul>
+<li>Liga, copas, estaduais e competições continentais dividem o calendário. Em meses cheios, rodar o elenco evita
+    cansaço e lesões.</li>
+<li>Ter mais tempo entre os jogos ajuda a recuperar a condição.</li>
+<li><strong>Supercopas:</strong> quem ganha a liga e quem ganha a copa do país se enfrentam em jogo único, em campo neutro. Alguns
+    países usam quatro clubes.</li>
+<li><strong>Lesões:</strong> cansaço e intensidade do jogo pesam. Cada lesão tem um tempo de recuperação.</li>
+</ul>
+<h2>7. Treino e evolução</h2>
+<ul>
+<li><strong>Jovens evoluem</strong> com treino e, principalmente, jogando. Partidas oficiais aceleram o desenvolvimento.</li>
+<li><strong>O potencial é um teto, não uma garantia:</strong> quem não joga, não treina bem ou fica parado pode não chegar lá.</li>
+<li><strong>Auge e declínio:</strong> cada jogador tem um auge. Depois dele, os atributos físicos caem primeiro; a experiência
+    segura os mentais por mais tempo.</li>
+<li><strong>Treino da semana:</strong> o foco escolhido (ou definido pelo auxiliar) orienta o que o elenco trabalha.</li>
+<li><strong>Base:</strong> todo ano chegam garotos novos. Dá para promover, emprestar ou dispensar. Um bom talento surge forte
+    cedo.</li>
+</ul>
+<h2>8. Mercado</h2>
+<ul>
+<li><strong>Valor de mercado:</strong> idade, habilidade, potencial, tempo de contrato, momento (forma e minutos) e o peso da liga
+    onde ele joga.</li>
+<li><strong>Negociação:</strong> proposta ao clube (compra ou empréstimo) e depois ao jogador (salário, duração, papel).
+    Clubes que precisam de caixa vendem mais fácil; titulares importantes custam mais.</li>
+<li><strong>Empréstimos:</strong> bons para dar minutos a jovens ou reforçar o elenco por uma temporada.
+    O jogador aceita ou não conforme o nível do clube e da liga; não há conversa de salário.</li>
+<li><strong>Contraproposta:</strong> se a sua oferta fica perto, o clube pode responder com as condições dele. Oferta muito baixa
+    encerra a conversa.</li>
+<li><strong>Janela fechada:</strong> dá para acertar a compra antes. Você paga na hora e o jogador chega quando a janela abrir.
+    Jogador sem contrato entra na hora.</li>
+<li><strong>Elenco completo:</strong> olhe a posição, a idade e o salário antes de fechar; vender também faz parte.</li>
+<li><strong>Fim de contrato:</strong> nos últimos meses o jogador pode assinar um pré-contrato e sair sem custo.</li>
+<li><strong>Propostas pelos seus jogadores:</strong> outros clubes fazem ofertas durante as janelas. Você aceita, recusa ou pede
+    mais.</li>
+<li><strong>A IA também negocia:</strong> os clubes do mundo compram, vendem, emprestam e renovam entre si, cada um com seu
+    orçamento e suas necessidades.</li>
+</ul>
+<h2>9. Contratos</h2>
+<ul>
+<li>Renove com antecedência: perto do fim, o jogador ganha força na conversa.</li>
+<li>Ambição conta: um jogador pode recusar um clube que não combina com o momento dele.</li>
+<li>O papel prometido (titular, rotação, reserva) afeta a satisfação depois.</li>
+<li><strong>Luvas:</strong> jogador livre ou em fim de contrato pede um valor para assinar, combinado antes do salário.</li>
+<li><strong>Aviso de contratos:</strong> no começo da temporada, o diretor de futebol lista os contratos que acabam em até 12 meses.
+    Nada é renovado sem a sua decisão.</li>
+<li><strong>Folha salarial:</strong> toda contratação e renovação precisa caber no teto. Um pré-contrato já reserva o salário do ano
+    seguinte.</li>
+</ul>
+<h2>10. Finanças</h2>
+<ul>
+<li><strong>Receitas:</strong> bilheteria (estádio e momento do time), direitos de TV (pela divisão e pelas fases alcançadas),
+    premiações, vendas de jogadores e patrocínios.</li>
+<li><strong>Despesas:</strong> salários, compras e luvas.</li>
+<li><strong>Rebaixamento</strong> reduz a receita de TV; <strong>acesso</strong> aumenta.</li>
+<li><strong>Contas no vermelho</strong> por muito tempo pesam na avaliação da diretoria.</li>
+<li><strong>Virada de temporada:</strong> a diretoria refaz a verba de contratações e o teto da folha conforme receitas, prêmios e
+    caixa. O resumo mostra campanha, finanças, elenco e metas em abas.</li>
+</ul>
+<h2>11. Diretoria e carreira</h2>
+<ul>
+<li>A diretoria acompanha as metas da temporada, as finanças e a evolução do time.</li>
+<li>Resultados muito abaixo do esperado podem levar à demissão. Desempregado, você recebe propostas de clubes do
+    tamanho que o seu trabalho justifica.</li>
+<li>Bom trabalho atrai convites de clubes maiores.</li>
+</ul>
+<h2>12. Seleções</h2>
+<ul>
+<li>Convocações chamam os melhores do país, estejam onde estiverem. Os clubes perdem os convocados nas datas FIFA.</li>
+<li>Ranking de seleções, Eliminatórias e Copa do Mundo acontecem no próprio mundo da carreira.</li>
+</ul>
+<h2>13. Como o mundo muda com o tempo</h2>
+<ul>
+<li><strong>Aposentadorias:</strong> a idade e o nível pesam. Muitos veteranos descem para clubes menores ou ligas alternativas
+    antes de parar.</li>
+<li><strong>Evolução ao longo do ano:</strong> jogadores sobem e caem durante a temporada, não só na virada.</li>
+<li><strong>Novos jogadores:</strong> cada geração traz talentos novos de todos os países, com potenciais variados.</li>
+<li><strong>Clubes:</strong> sobem e descem conforme os resultados, e as finanças acompanham.</li>
+<li><strong>Técnicos:</strong> são demitidos, contratados e mudam de clube como na vida real.</li>
+</ul>
+<h2>14. Bancos de dados e imagens</h2>
+<ul>
+<li><strong>Banco de dados:</strong> a comunidade pode criar bancos alternativos (JSON). Você aplica em Opções → Banco de dados, e
+    ele vale para carreiras novas.</li>
+<li><strong>Pacotes de imagens:</strong> escudos, logos de competições e fotos de jogadores. São opcionais e só funcionam com o
+    banco que corresponde a eles.</li>
+<li><strong>Catálogo:</strong> a lista do jogo mostra os pacotes avaliados. O download precisa de internet e de espaço livre; depois
+    disso, tudo volta a funcionar sem conexão.</li>
+<li>Os bancos e as imagens da comunidade são de responsabilidade de quem os criou.</li>
+</ul>
+<h3>Criando o seu banco</h3>
+<p>Baixe o <a href="kit-criador.zip">kit do criador</a>. Ele traz <code>modelo.json</code> (recorte do banco fictício do jogo: 12 ligas, 238
+clubes e elencos), <code>COLUNAS.md</code> (todas as colunas, com tipo e faixa), <code>montar-imagens.py</code> e imagens de exemplo.</p>
+<p><strong>1. Dados.</strong> Abra o <code>modelo.json</code> num editor de texto. Cada tabela tem <code>columns</code> (os nomes) e <code>rows</code> (uma linha por
+registro, na mesma ordem das colunas). Exemplo resumido:</p>
+<pre><code class="language-json">&quot;meta&quot;: { &quot;id&quot;: &quot;meu-banco&quot;, &quot;name&quot;: &quot;Meu banco&quot;, &quot;author&quot;: &quot;Seu nome&quot;,
+&quot;createdAt&quot;: &quot;2026-12-16T00:00:00.000Z&quot;, &quot;baseYear&quot;: 2026,
+&quot;imageIdSpace&quot;: &quot;pitchforge-oficial-1.0&quot; }
+
+&quot;clubs&quot;: { &quot;columns&quot;: [&quot;id&quot;, &quot;name&quot;, &quot;country&quot;, &quot;league_id&quot;, &quot;reputation&quot;, &quot;balance&quot;],
+&quot;rows&quot;: [ [262, &quot;RJ Vermelho&quot;, &quot;Brazil&quot;, 102422, 77, 17000000] ] }
+
+&quot;players&quot;: { &quot;columns&quot;: [&quot;id&quot;, &quot;club_id&quot;, &quot;nationality&quot;, &quot;name&quot;, &quot;age&quot;, &quot;ability&quot;, &quot;potential&quot;, &quot;contract_end&quot;],
+&quot;rows&quot;: [ [83282, 262, &quot;Uruguay&quot;, &quot;Thiago Morales&quot;, 31, 73, 75, &quot;2028-12-31&quot;] ] }
+</code></pre>
+<ul>
+<li>O <code>id</code> liga tudo: o <code>club_id</code> do jogador é o <code>id</code> do clube, e o <code>league_id</code> do clube é o <code>id</code> da liga.</li>
+<li>Para começar, troque nomes, idades e níveis e mantenha os <code>id</code>. Registro novo precisa de um <code>id</code> que não se repita.</li>
+<li>As 12 ligas do modelo precisam existir. Todo jogador com clube precisa de <code>contract_end</code> e de uma posição em
+    <code>player_positions_natural</code>. O <code>potential</code> não pode ser menor que o <code>ability</code>.</li>
+<li>Países ficam em inglês, como no modelo. Os textos não aceitam <code>&lt;</code>, <code>&gt;</code>, chaves nem crase.</li>
+</ul>
+<p><strong>2. Escudos e fotos.</strong> Salve cada imagem (PNG, JPG ou WEBP) com o <code>id</code> como nome, na pasta do tipo. A liga usa o
+<code>canonical_id</code>. Exemplo com os dados acima:</p>
+<pre><code class="language-text">imagens/clubes/262.png
+imagens/competicoes/BRA-1.png
+imagens/jogadores/83282.png
+imagens/tecnicos/2235.png
+</code></pre>
+<p>Com Python e Pillow instalados (<code>pip install pillow</code>), rode <code>python montar-imagens.py</code>. Ele cria
+<code>pitchforge-logos.sqlite</code> e <code>pitchforge-faces.sqlite</code>. Mantenha o <code>imageIdSpace</code> do modelo: sem ele, o jogo não usa as
+imagens. Quem ficar sem imagem recebe o escudo ou a silhueta do jogo.</p>
+<p><strong>3. No celular.</strong> Ponha o JSON e os dois arquivos de imagens na mesma pasta. No jogo, vá em Opções → Banco de dados →
+Carregar dados locais, escolha a pasta e toque em Aplicar. Se algo estiver errado, o jogo mostra a tabela e a linha. Depois,
+comece uma carreira nova. As imagens instaladas substituem as anteriores.</p>
+<p><strong>4. Para compartilhar.</strong> Envie o link do pacote para pitchforgefootball@gmail.com. Ele passa por uma verificação de
+segurança antes de entrar no catálogo. Use só imagens e textos que você criou ou tem permissão para usar.</p>
+<hr />
+<p><em>O modelo de simulação é próprio do Pitch Forge. Este manual descreve o que influencia cada situação, sem
+detalhar como os fatores são combinados.</em></p>
+</section>
+<section id="en" lang="en">
+<h1>Pitch Forge Football — Game manual</h1>
+<p>A quick guide to what matters in each part of the game. The simulation weighs many factors at once, always with a
+touch of the unexpected. This guide shows <strong>what counts</strong> in each situation, not the maths behind it.</p>
+<hr />
+<h2>1. The world</h2>
+<ul>
+<li>The game starts from a database of clubs, players, coaches and competitions with a real-world structure. The
+    default database uses fictional names.</li>
+<li>After day one the world is yours. Every career evolves its own way: players grow, decline, change clubs and
+    retire. Clubs go up and down, and coaches move on.</li>
+<li>Everything runs on your device, offline.</li>
+</ul>
+<h2>2. Getting started</h2>
+<ul>
+<li><strong>Choosing a club:</strong> the board sets goals that fit the club's size and moment (title, continental spot,
+    mid-table, promotion, survival).</li>
+<li><strong>Budget:</strong> you get transfer funds and wage room, and can move money between them.</li>
+<li><strong>Time:</strong> Continue moves day by day to the next event (a match, a window, a decision).</li>
+<li><strong>Season start:</strong> clubs without a coach or with a thin squad hire during the first week.</li>
+</ul>
+<h2>3. Squad</h2>
+<ul>
+<li><strong>Ability (OVR):</strong> current level in the player's best position.</li>
+<li><strong>Potential:</strong> how far he can go. Scouts show a range that gets sharper the more you watch him.</li>
+<li><strong>Positions:</strong> each player has natural positions and positions he can adapt to. Outside them he plays worse.</li>
+<li><strong>Condition:</strong> drops with matches and training and comes back with rest. Tired players make more mistakes and
+    get injured more often.</li>
+<li><strong>Match sharpness:</strong> comes from playing. Players who sit out for long lose it.</li>
+<li><strong>Morale and happiness:</strong> results, minutes, squad role and kept promises all matter. An unhappy player performs
+    worse and may ask to leave.</li>
+</ul>
+<h2>4. Tactics</h2>
+<p>Every setting has an upside and a cost. None is best at everything: it depends on your squad and the opponent.</p>
+<ul>
+<li><strong>Formation:</strong> decides who covers each zone of the pitch. A squad that suits the shape performs better.</li>
+<li><strong>Mentality:</strong> attacking creates chances but leaves space behind. Defending reduces risk, and also your attack.</li>
+<li><strong>Tempo:</strong> a faster tempo speeds up moves but also increases fatigue and errors.</li>
+<li><strong>Passing:</strong> short passing rewards possession and technique; direct passing looks for depth and pace.</li>
+<li><strong>Attacking focus:</strong> down the flanks (wingers, full-backs, crosses) or through the middle (playmakers, one-twos,
+    runs).</li>
+<li><strong>Attacking plan:</strong> work the ball into the box, or cross early.</li>
+<li><strong>Long shots:</strong> more attempts from distance. Good with strong long-range finishers; otherwise you waste the ball.</li>
+<li><strong>Dribbling:</strong> more one-on-one play. It rewards good dribblers and exposes poor ones.</li>
+<li><strong>Defensive pressing:</strong> pressing higher wins the ball earlier, but it is tiring and leaves space in behind.</li>
+<li><strong>At half-time and in pauses:</strong> change the tactics, the shape and the players. You can also see the opponent's
+    shape.</li>
+</ul>
+<h2>5. The match, move by move</h2>
+<p>A match is a chain of duels. In each one, the attacker's qualities face the defender's, inside the match context
+and with a bit of luck.</p>
+<ul>
+<li><strong>Passing:</strong> passing, vision, decisions and technique, against the anticipation, positioning and marking of
+    whoever tries to cut it out.</li>
+<li><strong>Dribbling:</strong> dribbling, agility, acceleration and technique, against the marker's tackling, positioning and
+    strength.</li>
+<li><strong>Tackling:</strong> tackling, anticipation and concentration. A mistimed challenge becomes a foul or lets the man go.</li>
+<li><strong>Crosses and aerial duels:</strong> crossing quality against heading, jumping reach and strength in the box, on both
+    sides.</li>
+<li><strong>Finishing:</strong> finishing, composure, technique and decisions. Distance and defensive pressure change the odds a
+    lot. On the other side is the keeper: reflexes, positioning, one-on-ones and rushing out.</li>
+<li><strong>Loose ball:</strong> after a save, an interception or a challenge, the ball can fall to either team. A keeper who holds it
+    restarts with a throw or a kick.</li>
+<li><strong>Sending-off:</strong> the team plays a man short until the end.</li>
+<li><strong>Set pieces:</strong> corners, free kicks and penalties depend on the taker and on who wins the ball in the box.</li>
+<li><strong>Fouls and cards:</strong> risky tackles, fatigue and tense games bring more fouls. Booked players must be careful.</li>
+<li><strong>Context:</strong> fatigue during the match, home advantage (stronger with a full stadium), long trips, morale and the
+    coach's tactical reading.</li>
+<li><strong>Momentum:</strong> goals and good spells lift a team; the opponent can react.</li>
+<li><strong>Luck exists:</strong> a weaker team can win a match, but over a season quality shows.</li>
+</ul>
+<h2>6. Calendar and fatigue</h2>
+<ul>
+<li>League, cups, state leagues and continental competitions share the calendar. In busy months, rotation avoids
+    fatigue and injuries.</li>
+<li>More time between matches helps condition recover.</li>
+<li><strong>Injuries:</strong> fatigue and match intensity play a part. Every injury comes with a recovery time.</li>
+<li><strong>Super cups:</strong> each country's league winner and cup winner meet in a single match on neutral ground. Some countries
+    use four clubs.</li>
+</ul>
+<h2>7. Training and development</h2>
+<ul>
+<li><strong>Young players grow</strong> through training and, above all, through playing. Competitive matches speed it up.</li>
+<li><strong>Potential is a ceiling, not a promise:</strong> players who don't play, train badly or stall may never reach it.</li>
+<li><strong>Peak and decline:</strong> every player has a peak. After it, physical attributes drop first; experience holds the
+    mental ones for longer.</li>
+<li><strong>Weekly training:</strong> the chosen focus (or the assistant's) guides what the squad works on.</li>
+<li><strong>Youth:</strong> new kids arrive every year. You can promote, loan or release them. A real talent shows early.</li>
+</ul>
+<h2>8. Transfers</h2>
+<ul>
+<li><strong>Market value:</strong> age, ability, potential, contract length, current form and minutes, and the weight of his
+    league.</li>
+<li><strong>Negotiation:</strong> an offer to the club (transfer or loan), then to the player (wage, length, role). Clubs that
+    need cash sell more easily; key starters cost more.</li>
+<li><strong>Loans:</strong> good for giving young players minutes, or for reinforcing the squad for a season.
+    The player says yes or no based on the level of the club and league; there are no wage talks.</li>
+<li><strong>Counter-offers:</strong> if your bid is close, the club may reply with its own terms. A very low bid ends the talks.</li>
+<li><strong>Closed window:</strong> you can agree a transfer early. You pay right away and the player arrives when the window opens.
+    A player without a contract joins at once.</li>
+<li><strong>Full squad:</strong> check position, age and wage before closing a deal; selling is part of the job too.</li>
+<li><strong>End of contract:</strong> in the final months a player can sign a pre-contract and leave for free.</li>
+<li><strong>Bids for your players:</strong> other clubs make offers during the windows. You can accept, reject or ask for more.</li>
+<li><strong>The AI trades too:</strong> clubs around the world buy, sell, loan and renew among themselves, each with its own
+    budget and needs.</li>
+</ul>
+<h2>9. Contracts</h2>
+<ul>
+<li>Renew early: near the end of his deal, the player gains leverage.</li>
+<li>Ambition matters: a player may turn down a club that doesn't fit his career moment.</li>
+<li>The promised role (starter, rotation, backup) affects his happiness later.</li>
+<li><strong>Signing fee:</strong> a free agent, or a player at the end of his deal, asks for a fee to sign, agreed before the wage.</li>
+<li><strong>Contract notice:</strong> at the start of the season the football director lists deals ending within 12 months. Nothing is
+    renewed without your decision.</li>
+<li><strong>Wage bill:</strong> every signing and renewal has to fit the cap. A pre-contract already reserves next year's wage.</li>
+</ul>
+<h2>10. Finances</h2>
+<ul>
+<li><strong>Income:</strong> gate receipts (stadium and form), TV money (by division and rounds reached), prize money, player
+    sales and sponsorship.</li>
+<li><strong>Costs:</strong> wages, transfers and signing fees.</li>
+<li><strong>Relegation</strong> cuts TV income; <strong>promotion</strong> raises it.</li>
+<li><strong>Long spells in the red</strong> weigh on the board's view.</li>
+<li><strong>Season change:</strong> the board resets the transfer budget and wage cap from income, prize money and cash. The summary
+    shows campaign, finances, squad and goals in tabs.</li>
+</ul>
+<h2>11. Board and career</h2>
+<ul>
+<li>The board follows the season goals, the finances and the team's progress.</li>
+<li>Results far below expectations can get you sacked. While unemployed, you get offers from clubs that match your
+    record.</li>
+<li>Good work attracts bigger clubs.</li>
+</ul>
+<h2>12. National teams</h2>
+<ul>
+<li>National teams call up the country's best, wherever they play. Clubs lose those players on international dates.</li>
+<li>The national team ranking, qualifiers and the World Cup all happen inside your career world.</li>
+</ul>
+<h2>13. How the world changes over time</h2>
+<ul>
+<li><strong>Retirements:</strong> age and level matter. Many veterans move to smaller clubs or alternative leagues before they
+    stop.</li>
+<li><strong>Development through the year:</strong> players rise and fall during the season, not only when it changes.</li>
+<li><strong>New players:</strong> every generation brings new talent from every country, with varied potential.</li>
+<li><strong>Clubs:</strong> they go up and down with results, and their finances follow.</li>
+<li><strong>Coaches:</strong> they are sacked, hired and move clubs, as in real life.</li>
+</ul>
+<h2>14. Databases and images</h2>
+<ul>
+<li><strong>Databases:</strong> the community can build alternative databases (JSON). Apply one in Options → Database; it counts
+    for new careers.</li>
+<li><strong>Image packs:</strong> club crests, competition logos and player photos. They are optional and only work with the
+    database they belong to.</li>
+<li><strong>Catalog:</strong> the in-game list shows reviewed packs. Downloading needs internet and free space; after that,
+    everything works offline again.</li>
+<li>Community databases and images are the responsibility of whoever made them.</li>
+</ul>
+<h3>Making your own database</h3>
+<p>Download the <a href="kit-criador.zip">creator kit</a>. It has <code>modelo.json</code> (a cut of the game's fictional database: 12 leagues,
+238 clubs and their squads), <code>COLUNAS.md</code> (every column, with type and range), <code>montar-imagens.py</code> and sample images.</p>
+<p><strong>1. Data.</strong> Open <code>modelo.json</code> in a text editor. Each table has <code>columns</code> (the names) and <code>rows</code> (one line per record,
+in the same order as the columns). Short example:</p>
+<pre><code class="language-json">&quot;meta&quot;: { &quot;id&quot;: &quot;meu-banco&quot;, &quot;name&quot;: &quot;Meu banco&quot;, &quot;author&quot;: &quot;Seu nome&quot;,
+&quot;createdAt&quot;: &quot;2026-12-16T00:00:00.000Z&quot;, &quot;baseYear&quot;: 2026,
+&quot;imageIdSpace&quot;: &quot;pitchforge-oficial-1.0&quot; }
+
+&quot;clubs&quot;: { &quot;columns&quot;: [&quot;id&quot;, &quot;name&quot;, &quot;country&quot;, &quot;league_id&quot;, &quot;reputation&quot;, &quot;balance&quot;],
+&quot;rows&quot;: [ [262, &quot;RJ Vermelho&quot;, &quot;Brazil&quot;, 102422, 77, 17000000] ] }
+
+&quot;players&quot;: { &quot;columns&quot;: [&quot;id&quot;, &quot;club_id&quot;, &quot;nationality&quot;, &quot;name&quot;, &quot;age&quot;, &quot;ability&quot;, &quot;potential&quot;, &quot;contract_end&quot;],
+&quot;rows&quot;: [ [83282, 262, &quot;Uruguay&quot;, &quot;Thiago Morales&quot;, 31, 73, 75, &quot;2028-12-31&quot;] ] }
+</code></pre>
+<ul>
+<li>The <code>id</code> links everything: a player's <code>club_id</code> is the club's <code>id</code>, and a club's <code>league_id</code> is the league's <code>id</code>.</li>
+<li>To start, change names, ages and levels and keep the <code>id</code> values. A new record needs an <code>id</code> that is not in use.</li>
+<li>The 12 leagues in the model must exist. Every player with a club needs <code>contract_end</code> and a position in
+    <code>player_positions_natural</code>. <code>potential</code> cannot be lower than <code>ability</code>.</li>
+<li>Countries are in English, as in the model. Texts cannot contain <code>&lt;</code>, <code>&gt;</code>, braces or backticks.</li>
+</ul>
+<p><strong>2. Crests and photos.</strong> Save each image (PNG, JPG or WEBP) with the <code>id</code> as its name, in the folder for its type.
+A league uses its <code>canonical_id</code>. Example with the data above (clubs, competitions, players, coaches):</p>
+<pre><code class="language-text">imagens/clubes/262.png
+imagens/competicoes/BRA-1.png
+imagens/jogadores/83282.png
+imagens/tecnicos/2235.png
+</code></pre>
+<p>With Python and Pillow installed (<code>pip install pillow</code>), run <code>python montar-imagens.py</code>. It creates
+<code>pitchforge-logos.sqlite</code> and <code>pitchforge-faces.sqlite</code>. Keep the <code>imageIdSpace</code> from the model: without it, the game does
+not use the images. Anyone without an image gets the game's own crest or silhouette.</p>
+<p><strong>3. On the phone.</strong> Put the JSON and the two image files in the same folder. In the game, go to Options → Database →
+Load local data, choose the folder and tap Apply. If something is wrong, the game shows the table and the line. Then start a
+new career. Installed images replace the previous ones.</p>
+<p><strong>4. Sharing.</strong> Send the pack's link to pitchforgefootball@gmail.com. It goes through a safety check before it joins the
+catalog. Use only images and texts that you made or have permission to use.</p>
+<hr />
+<p><em>The simulation model is Pitch Forge's own. This manual describes what influences each situation, without detailing
+how the factors are combined.</em></p>
+</section>
+<section id="es" lang="es">
+<h1>Pitch Forge Football — Manual del juego</h1>
+<p>Una guía rápida de lo que importa en cada parte del juego. La simulación combina muchos factores a la vez, siempre
+con una dosis de imprevisto. Aquí ves <strong>qué pesa</strong> en cada situación, no las cuentas que hay detrás.</p>
+<hr />
+<h2>1. El mundo</h2>
+<ul>
+<li>El juego empieza con una base de datos de clubes, jugadores, entrenadores y competiciones con estructura real
+    (nombres ficticios en la base por defecto).</li>
+<li>Después del primer día, el mundo es tuyo y cada carrera evoluciona a su manera. Los jugadores crecen, bajan de
+    nivel, cambian de club y se retiran. Los clubes suben y bajan, y los entrenadores cambian de banquillo.</li>
+<li>Todo funciona en el dispositivo, sin internet.</li>
+</ul>
+<h2>2. Primeros pasos</h2>
+<ul>
+<li><strong>Elección del club:</strong> la directiva fija metas según el tamaño y el momento del club (título, plaza
+    continental, mitad de tabla, ascenso, permanencia).</li>
+<li><strong>Presupuesto:</strong> saldo para fichajes y margen salarial; puedes pasar dinero de uno a otro.</li>
+<li><strong>Tiempo:</strong> Continuar avanza día a día hasta el próximo compromiso (partido, ventana, decisión).</li>
+<li><strong>Inicio de temporada:</strong> los clubes sin entrenador o con plantilla corta fichan en la primera semana.</li>
+</ul>
+<h2>3. Plantilla</h2>
+<ul>
+<li><strong>Habilidad (OVR):</strong> el nivel actual en su mejor posición.</li>
+<li><strong>Potencial:</strong> hasta dónde puede llegar. Los ojeadores muestran un rango que se afina cuanto más lo siguen.</li>
+<li><strong>Posiciones:</strong> cada jugador tiene posiciones naturales y otras en las que se adapta. Fuera de ellas rinde menos.</li>
+<li><strong>Condición física:</strong> baja con partidos y entrenamientos y se recupera con descanso. Un jugador cansado falla más
+    y tiene más riesgo de lesión.</li>
+<li><strong>Ritmo de juego:</strong> viene de jugar. Quien pasa mucho tiempo parado lo pierde.</li>
+<li><strong>Moral y satisfacción:</strong> influyen los resultados, los minutos, el rol en la plantilla y las promesas cumplidas.
+    Un jugador insatisfecho rinde menos y puede pedir salir.</li>
+</ul>
+<h2>4. Tácticas</h2>
+<p>Cada ajuste tiene un lado bueno y un coste. Ninguno es mejor en todo: depende de tu plantilla y del rival.</p>
+<ul>
+<li><strong>Formación:</strong> define quién ocupa cada zona del campo. Una plantilla que encaja en el dibujo rinde más.</li>
+<li><strong>Mentalidad:</strong> arriesgar crea ocasiones, pero deja espacio atrás. Proteger reduce el riesgo y también el ataque.</li>
+<li><strong>Ritmo:</strong> más rápido acelera las jugadas y aumenta el desgaste y los errores.</li>
+<li><strong>Pase:</strong> el corto premia la posesión y la técnica; el directo busca profundidad y velocidad.</li>
+<li><strong>Foco ofensivo:</strong> por las bandas (extremos, laterales, centros) o por dentro (mediapuntas, paredes, llegadas).</li>
+<li><strong>Plan ofensivo:</strong> elaborar hasta el área o centrar pronto.</li>
+<li><strong>Tiros lejanos:</strong> más intentos desde fuera del área. Funcionan con buenos tiradores; si no, se pierde la
+    posesión.</li>
+<li><strong>Regates:</strong> más jugadas individuales. Premian al buen regateador y exponen al que no lo es.</li>
+<li><strong>Presión defensiva:</strong> presionar arriba recupera antes, pero cansa y deja espacio a la espalda.</li>
+<li><strong>En el descanso y en las pausas:</strong> puedes cambiar táctica, dibujo y jugadores. También ves la formación del
+    rival.</li>
+</ul>
+<h2>5. El partido, jugada a jugada</h2>
+<p>El partido es una cadena de duelos. En cada uno, las cualidades de quien ataca se miden contra las de quien
+defiende, con el contexto del partido y algo de suerte.</p>
+<ul>
+<li><strong>Pase:</strong> pase, visión, decisiones y técnica, contra la anticipación, la colocación y el marcaje de quien intenta
+    cortarlo.</li>
+<li><strong>Regate:</strong> regate, agilidad, aceleración y técnica, contra la entrada, la colocación y la fuerza del marcador.</li>
+<li><strong>Entrada:</strong> entradas, anticipación y concentración. Una entrada a destiempo es falta o deja pasar al rival.</li>
+<li><strong>Centros y juego aéreo:</strong> la calidad del centro contra el juego aéreo, el salto y la fuerza en el área, de los dos
+    lados.</li>
+<li><strong>Remate:</strong> definición, serenidad, técnica y decisiones. La distancia y la presión del defensor cambian mucho la
+    probabilidad. Enfrente está el portero: reflejos, colocación, uno contra uno y salidas.</li>
+<li><strong>Balón suelto:</strong> tras una parada, un corte o un duelo, el balón puede quedar para cualquiera de los dos equipos. El
+    portero que lo atrapa saca con la mano o con el pie.</li>
+<li><strong>Expulsión:</strong> el equipo sigue con uno menos hasta el final.</li>
+<li><strong>Balón parado:</strong> córners, faltas y penaltis dependen de quien lanza y de quien disputa en el área.</li>
+<li><strong>Faltas y tarjetas:</strong> las entradas arriesgadas, el cansancio y los partidos tensos traen más faltas. El
+    amonestado debe tener cuidado.</li>
+<li><strong>Contexto:</strong> el cansancio durante el partido, la localía (pesa más con estadio lleno), los viajes largos, la moral
+    y la lectura táctica del entrenador.</li>
+<li><strong>Momento:</strong> los goles y las buenas rachas dan confianza; el rival puede reaccionar.</li>
+<li><strong>La suerte existe:</strong> un equipo más débil puede ganar un partido, pero a lo largo de la temporada la calidad se
+    impone.</li>
+</ul>
+<h2>6. Calendario y desgaste</h2>
+<ul>
+<li>Liga, copas, torneos estatales y competiciones continentales comparten el calendario. En meses cargados, rotar
+    evita cansancio y lesiones.</li>
+<li>Más tiempo entre partidos ayuda a recuperar la condición.</li>
+<li><strong>Lesiones:</strong> influyen el cansancio y la intensidad del partido. Cada lesión tiene su tiempo de recuperación.</li>
+<li><strong>Supercopas:</strong> el campeón de liga y el de copa de cada país se enfrentan a partido único en campo neutral. Algunos
+    países usan cuatro clubes.</li>
+</ul>
+<h2>7. Entrenamiento y evolución</h2>
+<ul>
+<li><strong>Los jóvenes evolucionan</strong> con entrenamiento y, sobre todo, jugando. Los partidos oficiales aceleran el
+    desarrollo.</li>
+<li><strong>El potencial es un techo, no una garantía:</strong> quien no juega, entrena mal o se estanca puede no alcanzarlo.</li>
+<li><strong>Plenitud y declive:</strong> cada jugador tiene su mejor momento. Después, los atributos físicos caen primero; la
+    experiencia sostiene más tiempo los mentales.</li>
+<li><strong>Entrenamiento semanal:</strong> el foco elegido (o el del asistente) orienta lo que trabaja la plantilla.</li>
+<li><strong>Cantera:</strong> cada año llegan chicos nuevos. Puedes subirlos, cederlos o liberarlos. Un gran talento se nota
+    pronto.</li>
+</ul>
+<h2>8. Mercado</h2>
+<ul>
+<li><strong>Valor de mercado:</strong> edad, habilidad, potencial, años de contrato, momento (forma y minutos) y el peso de su
+    liga.</li>
+<li><strong>Negociación:</strong> oferta al club (traspaso o cesión) y después al jugador (salario, duración, rol). Los clubes que
+    necesitan caja venden más fácil; los titulares importantes cuestan más.</li>
+<li><strong>Cesiones:</strong> sirven para dar minutos a jóvenes o reforzar la plantilla una temporada.
+    El jugador acepta o no según el nivel del club y de la liga; no se negocia salario.</li>
+<li><strong>Contraoferta:</strong> si tu oferta está cerca, el club puede responder con sus condiciones. Una oferta muy baja cierra la
+    conversación.</li>
+<li><strong>Ventana cerrada:</strong> puedes cerrar el fichaje antes. Pagas en el momento y el jugador llega cuando abra la ventana.
+    Un jugador sin contrato entra al instante.</li>
+<li><strong>Plantilla completa:</strong> mira la posición, la edad y el salario antes de cerrar; vender también cuenta.</li>
+<li><strong>Fin de contrato:</strong> en los últimos meses el jugador puede firmar un precontrato y salir gratis.</li>
+<li><strong>Ofertas por tus jugadores:</strong> otros clubes hacen ofertas durante las ventanas. Puedes aceptar, rechazar o pedir
+    más.</li>
+<li><strong>La IA también negocia:</strong> los clubes del mundo compran, venden, ceden y renuevan entre sí, cada uno con su
+    presupuesto y sus necesidades.</li>
+</ul>
+<h2>9. Contratos</h2>
+<ul>
+<li>Renueva con antelación: cerca del final, el jugador gana fuerza en la negociación.</li>
+<li>La ambición cuenta: un jugador puede rechazar un club que no encaja con su momento.</li>
+<li>El rol prometido (titular, rotación, suplente) afecta después a su satisfacción.</li>
+<li><strong>Prima de fichaje:</strong> un jugador libre o en fin de contrato pide una cantidad por firmar, que se acuerda antes del
+    salario.</li>
+<li><strong>Aviso de contratos:</strong> al empezar la temporada, el director deportivo lista los contratos que acaban en 12 meses o
+    menos. Nada se renueva sin tu decisión.</li>
+<li><strong>Masa salarial:</strong> todo fichaje y renovación debe caber en el límite. Un precontrato ya reserva el salario del año
+    siguiente.</li>
+</ul>
+<h2>10. Finanzas</h2>
+<ul>
+<li><strong>Ingresos:</strong> taquilla (estadio y momento del equipo), derechos de TV (por división y rondas alcanzadas),
+    premios, ventas de jugadores y patrocinio.</li>
+<li><strong>Gastos:</strong> salarios, fichajes y primas de fichaje.</li>
+<li><strong>El descenso</strong> reduce los ingresos de TV; <strong>el ascenso</strong> los aumenta.</li>
+<li><strong>Estar en números rojos</strong> mucho tiempo pesa en la valoración de la directiva.</li>
+<li><strong>Cambio de temporada:</strong> la directiva rehace el presupuesto de fichajes y el límite salarial según ingresos, premios
+    y caja. El resumen muestra campaña, finanzas, plantilla y metas en pestañas.</li>
+</ul>
+<h2>11. Directiva y carrera</h2>
+<ul>
+<li>La directiva sigue las metas de la temporada, las finanzas y la evolución del equipo.</li>
+<li>Resultados muy por debajo de lo esperado pueden costarte el puesto. Sin club, recibes ofertas de equipos acordes
+    a tu trabajo.</li>
+<li>Un buen trabajo atrae a clubes más grandes.</li>
+</ul>
+<h2>12. Selecciones</h2>
+<ul>
+<li>Las convocatorias llaman a los mejores del país, jueguen donde jueguen. Los clubes pierden a los convocados en
+    las fechas FIFA.</li>
+<li>El ranking de selecciones, las eliminatorias y el Mundial ocurren dentro de tu mundo.</li>
+</ul>
+<h2>13. Cómo cambia el mundo con el tiempo</h2>
+<ul>
+<li><strong>Retiradas:</strong> pesan la edad y el nivel. Muchos veteranos pasan por clubes más pequeños o ligas alternativas
+    antes de colgar las botas.</li>
+<li><strong>Evolución durante el año:</strong> los jugadores suben y bajan a lo largo de la temporada, no solo al cambiarla.</li>
+<li><strong>Nuevos jugadores:</strong> cada generación trae talento nuevo de todos los países, con potenciales variados.</li>
+<li><strong>Clubes:</strong> suben y bajan según los resultados, y sus finanzas los siguen.</li>
+<li><strong>Entrenadores:</strong> son despedidos, contratados y cambian de club, como en la vida real.</li>
+</ul>
+<h2>14. Bases de datos e imágenes</h2>
+<ul>
+<li><strong>Bases de datos:</strong> la comunidad puede crear bases alternativas (JSON). Se aplican en Opciones → Base de datos y
+    valen para carreras nuevas.</li>
+<li><strong>Paquetes de imágenes:</strong> escudos, logos de competiciones y fotos de jugadores. Son opcionales y solo funcionan
+    con la base a la que pertenecen.</li>
+<li><strong>Catálogo:</strong> la lista del juego muestra los paquetes revisados. La descarga necesita internet y espacio libre;
+    después, todo vuelve a funcionar sin conexión.</li>
+<li>Las bases e imágenes de la comunidad son responsabilidad de quien las creó.</li>
+</ul>
+<h3>Crea tu propia base</h3>
+<p>Descarga el <a href="kit-criador.zip">kit del creador</a>. Trae <code>modelo.json</code> (un recorte de la base ficticia del juego: 12 ligas, 238
+clubes y sus plantillas), <code>COLUNAS.md</code> (todas las columnas, con tipo y rango), <code>montar-imagens.py</code> e imágenes de ejemplo.</p>
+<p><strong>1. Datos.</strong> Abre <code>modelo.json</code> en un editor de texto. Cada tabla tiene <code>columns</code> (los nombres) y <code>rows</code> (una línea por
+registro, en el mismo orden que las columnas). Ejemplo resumido:</p>
+<pre><code class="language-json">&quot;meta&quot;: { &quot;id&quot;: &quot;meu-banco&quot;, &quot;name&quot;: &quot;Meu banco&quot;, &quot;author&quot;: &quot;Seu nome&quot;,
+&quot;createdAt&quot;: &quot;2026-12-16T00:00:00.000Z&quot;, &quot;baseYear&quot;: 2026,
+&quot;imageIdSpace&quot;: &quot;pitchforge-oficial-1.0&quot; }
+
+&quot;clubs&quot;: { &quot;columns&quot;: [&quot;id&quot;, &quot;name&quot;, &quot;country&quot;, &quot;league_id&quot;, &quot;reputation&quot;, &quot;balance&quot;],
+&quot;rows&quot;: [ [262, &quot;RJ Vermelho&quot;, &quot;Brazil&quot;, 102422, 77, 17000000] ] }
+
+&quot;players&quot;: { &quot;columns&quot;: [&quot;id&quot;, &quot;club_id&quot;, &quot;nationality&quot;, &quot;name&quot;, &quot;age&quot;, &quot;ability&quot;, &quot;potential&quot;, &quot;contract_end&quot;],
+&quot;rows&quot;: [ [83282, 262, &quot;Uruguay&quot;, &quot;Thiago Morales&quot;, 31, 73, 75, &quot;2028-12-31&quot;] ] }
+</code></pre>
+<ul>
+<li>El <code>id</code> lo une todo: el <code>club_id</code> del jugador es el <code>id</code> del club, y el <code>league_id</code> del club es el <code>id</code> de la liga.</li>
+<li>Para empezar, cambia nombres, edades y niveles y conserva los <code>id</code>. Un registro nuevo necesita un <code>id</code> que no se repita.</li>
+<li>Las 12 ligas del modelo deben existir. Todo jugador con club necesita <code>contract_end</code> y una posición en
+    <code>player_positions_natural</code>. El <code>potential</code> no puede ser menor que el <code>ability</code>.</li>
+<li>Los países van en inglés, como en el modelo. Los textos no aceptan <code>&lt;</code>, <code>&gt;</code>, llaves ni acentos graves.</li>
+</ul>
+<p><strong>2. Escudos y fotos.</strong> Guarda cada imagen (PNG, JPG o WEBP) con el <code>id</code> como nombre, en la carpeta de su tipo. La liga usa
+su <code>canonical_id</code>. Ejemplo con los datos de arriba (clubes, competiciones, jugadores, entrenadores):</p>
+<pre><code class="language-text">imagens/clubes/262.png
+imagens/competicoes/BRA-1.png
+imagens/jogadores/83282.png
+imagens/tecnicos/2235.png
+</code></pre>
+<p>Con Python y Pillow instalados (<code>pip install pillow</code>), ejecuta <code>python montar-imagens.py</code>. Crea
+<code>pitchforge-logos.sqlite</code> y <code>pitchforge-faces.sqlite</code>. Conserva el <code>imageIdSpace</code> del modelo: sin él, el juego no usa las
+imágenes. Quien no tenga imagen recibe el escudo o la silueta del juego.</p>
+<p><strong>3. En el móvil.</strong> Pon el JSON y los dos archivos de imágenes en la misma carpeta. En el juego, ve a Opciones → Base de
+datos → Cargar datos locales, elige la carpeta y toca Aplicar. Si algo está mal, el juego muestra la tabla y la línea. Después,
+empieza una carrera nueva. Las imágenes instaladas sustituyen a las anteriores.</p>
+<p><strong>4. Para compartir.</strong> Envía el enlace del paquete a pitchforgefootball@gmail.com. Pasa por una verificación de seguridad
+antes de entrar en el catálogo. Usa solo imágenes y textos que hayas creado o que tengas permiso para usar.</p>
+<hr />
+<p><em>El modelo de simulación es propio de Pitch Forge. Este manual describe qué influye en cada situación, sin detallar
+cómo se combinan los factores.</em></p>
+</section>
+</body>
+</html>
