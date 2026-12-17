@@ -6,17 +6,17 @@
       "id": "pitchforge-real",
       "name": "Patch Ultimate Dez/26",
       "author": "maikksantos",
-      "version": "2026.3",
+      "version": "2026.4",
       "baseYear": 2026,
-      "url": "pf1:ZflLDDzXUk7BqIHVSvW+TwI03xX2Wu5iKH6Q9g9c01+4U23FgrliUNfaj13YVpBfhIrMIIa7AUoTwZbzvVv3gZJbGKZ4QRnRW4Dtjm0OjxmSeILqBps63hlNsXFXwQ==",
-      "sha256": "17a0e58c8e911bf8395affbe4b0271bcf875cc2adab2fdad3964ccfb2226ede6",
-      "bytes": 36474139,
-      "approvedAt": "2026-12-16",
+      "url": "pf1:ZflLDDzX908jVZfEemnwjALiQuKMMssG9xwtGz0GZVg9QlxwwSqMisjdLUUv1MUe/7CGTxqRCTQjualOW1aKVyT2oPF/NuUUh8u7lA38BfJHjqHBGdCoHEZ1YzVtJA==",
+      "sha256": "7cc7d088911a5e08c201815130ebd135a181144ce0ee226400919de3df0bf233",
+      "bytes": 36474179,
+      "approvedAt": "2026-12-17",
       "images": {
         "logos": {
-          "url": "pf1:ZflLDDzXbBjjMIujC+X6/au9sZ4nACo8EkaNDtktyF91qdsFTubFVXG23HmXcm8uEHbEfDL/1646r62LIfMzfkn6HmN/rf1Evl3dOW0XIZs6w5cXGLzy7ScpjW0M8Q==",
-          "sha256": "05a0a0979e19a21592d420be9eb1e437a73bf34b8bb30ae4f6d9b748a43a3f51",
-          "bytes": 20840448
+          "url": "pf1:ZflLDDzXYe7K56dIgHkt6nR3bnagMJkvIC1xpICj/8FOHWbqIQF8VENLqjW8O9e7OyrQLnT6/x7fngqIjhifeqv0WO2XtX7dV4uLVP/P3eqWAXGDMXYx8bnjJZ9o3Q==",
+          "sha256": "75ec98729cfe7b3191f4707d7a3be35a2bf1788020fd7310bfc24938c531ca5e",
+          "bytes": 21692416
         },
         "faces": {
           "url": "pf1:ZflLDDzXP0ocwywK3mpQ7olh7WTDA/DdQtbSz0+bQxmwiieXIalRPJAIzigZc8WuepOgiJXCT4devxu+x6ttkCmicTndln+mT/YBrFmUkaw8KLlaGjHOwWeSOq27+A==",
