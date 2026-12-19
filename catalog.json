@@ -1,5 +1,34 @@
 {
   "format": "pitchforge-world-db-catalog",
   "version": 1,
-  "packs": []
+  "packs": [
+    {
+      "id": "pitchforge-real",
+      "name": "Patch Ultimate Dez/26",
+      "author": "maikksantos",
+      "version": "2026.4",
+      "baseYear": 2026,
+      "url": "pf1:ZflLDDzX908jVZfEemnwjALiQuKMMssG9xwtGz0GZVg9QlxwwSqMisjdLUUv1MUe/7CGTxqRCTQjualOW1aKVyT2oPF/NuUUh8u7lA38BfJHjqHBGdCoHEZ1YzVtJA==",
+      "sha256": "7cc7d088911a5e08c201815130ebd135a181144ce0ee226400919de3df0bf233",
+      "bytes": 36474179,
+      "approvedAt": "2026-12-17",
+      "images": {
+        "logos": {
+          "url": "pf1:ZflLDDzXYe7K56dIgHkt6nR3bnagMJkvIC1xpICj/8FOHWbqIQF8VENLqjW8O9e7OyrQLnT6/x7fngqIjhifeqv0WO2XtX7dV4uLVP/P3eqWAXGDMXYx8bnjJZ9o3Q==",
+          "sha256": "75ec98729cfe7b3191f4707d7a3be35a2bf1788020fd7310bfc24938c531ca5e",
+          "bytes": 21692416
+        },
+        "faces": {
+          "url": "pf1:ZflLDDzXP0ocwywK3mpQ7olh7WTDA/DdQtbSz0+bQxmwiieXIalRPJAIzigZc8WuepOgiJXCT4devxu+x6ttkCmicTndln+mT/YBrFmUkaw8KLlaGjHOwWeSOq27+A==",
+          "sha256": "f775674db9b4efb253ca4ba3bb262c80d1cb6e7f7584638a79a816a478bb2bf5",
+          "bytes": 256638976
+        },
+        "regens": {
+          "url": "pf1:ZflLDDzXlA2v0/w/Fvooaj22g02jPB3+1eT1RXSc4l8elMliIjbDSxZah/V6J0NaZUuyDInY+RnqZJEOmcVnejcpHWACZv1vdP+6A4K2mWVM7SsKP7T6fsReU5xTnw==",
+          "sha256": "f53ba6e1e7d25f2473c04e2d6ee7e9e009c23d076cd7a96faf246fa7209351c3",
+          "bytes": 117768192
+        }
+      }
+    }
+  ]
 }
